@@ -1,32 +1,18 @@
-<h1 align="center">Hi 👋, I'm Ege</h1>
-<h3 align="center">Fourth-year Computer Engineering student at Inonu University</h3>
+### Merhaba, ben Ege
 
-- 🔭 I’m currently working on **Python,Psql**
+İnönü Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. **Makine Öğrenmesi**, **Veri Analizi** ve **Backend / Veritabanı Sistemleri** alanlarında projeler geliştiriyorum.
 
-- 🌱 I’m currently learning **Python, Kotlin , Java , Psql**
+- Güncel olarak Türkçe metin sınıflandırma (NLP) ve zaman serisi tahminleme üzerine ekip projelerinde çalışıyorum.
+- **Python**, **Java** ve **PostgreSQL** kullanarak uygulamalar geliştiriyorum.
 
-- 👨‍💻 All of my projects are available at [https://github.com/EgeNegir](https://github.com/EgeNegir)
+#### Teknolojiler
 
-- 📫 How to reach me **egenegir17@gmail.com**
+- **Diller:** Python, Java, SQL, Kotlin
+- **Veri ve Makine Öğrenmesi:** Scikit-Learn, Pandas, NumPy, TF-IDF, NLP, Zaman Serileri
+- **Backend ve Veritabanı:** PostgreSQL, PL/pgSQL, FastAPI, Node.js, REST API
+- **Araçlar:** Git, GitHub, JUnit
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/ege-negir-23202930b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ege-negir" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/EgeN17" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/egen17/" height="30" width="40" /></a>
-</p>
+#### İletişim
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  </a>
-  <a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="kotlin" width="40" height="40"/> 
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/> 
-  </a>
-</p>
+- **LinkedIn:** [linkedin.com/in/egenegir17](https://linkedin.com/in/egenegir17)
+- **E-posta:** egenegir17@gmail.com
